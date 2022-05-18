@@ -1,2 +1,0 @@
-# on wiki
-new pages
