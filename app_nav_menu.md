@@ -1,1 +1,1 @@
-[app_nav_home](action_load:home_gallery)
+[app_nav_home](action_load home_gallery)
