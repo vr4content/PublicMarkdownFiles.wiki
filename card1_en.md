@@ -4,6 +4,6 @@ A wonderful serenity has taken possession of my entire soul, like these sweet mo
 
 [tags](image tracker|any surface|history|ww2)
 
-[predownload_button](button_predownload)
+[predownload_button](button_predownload_en)
 
-[ar_button](button_predownload)
+[ar_button](button_predownload_en)
