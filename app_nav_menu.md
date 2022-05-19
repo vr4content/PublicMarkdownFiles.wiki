@@ -1,1 +1,1 @@
-[app_nav_home](excelent.com)
+[app_nav_home](action_load:home_gallery)
