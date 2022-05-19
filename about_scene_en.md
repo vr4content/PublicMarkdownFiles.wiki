@@ -1,7 +1,6 @@
 # about this App
 Lorem ipsum dolor sit amet, pro [no vide ludus comprehensam](www.vr4content.com), facete virtute quo eu. Sanctus inciderint eam at, pri noster ornatus splendide an. Pertinax consequat pri in. Eu usu oblique persius similique, vel viderer forensibus ne. Numquam labores his no, unum iuvaret sententiae cum ea, possit accumsan ius et.
-![image](https://user-images.githubusercontent.com/83698979/169075227-c8710f20-9977-4dfb-bff7-697a834bde60.png)
-
+![logos](https://user-images.githubusercontent.com/83698979/169365758-8cd151b2-daf9-4206-9d4d-fbd093503143.jpg)
 ## Quo primis dissentias
 Mundi integre facilisi ne qui, cum ea soleat facete principes. Tibique minimum mei eu, ex cum eruditi incorrupte repudiandae, est nullam deseruisse id. Id sea errem debitis necessitatibus. Mel nisl natum ex, sed ea mucius maiestatis cotidieque. Epicuri molestie deterruisset mea te. Luptatum delicatissimi vis eu, populo scaevola adversarium mei an, dissentiet repudiandae vis in. Alia forensibus omittantur ut eos, eu usu diceret aliquid suscipit.
 
